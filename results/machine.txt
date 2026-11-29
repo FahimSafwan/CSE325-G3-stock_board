@@ -1,0 +1,9 @@
+date:   2026-11-29 18:23
+cpu:    AMD Ryzen 7 5700G with Radeon Graphics
+cores:  6 (nproc)
+ram:    7.7Gi
+os:     Ubuntu 24.04.2 LTS
+kernel: 6.11.0-26-generic
+gcc:    gcc (Ubuntu 13.3.0-6ubuntu2~24.04) 13.3.0
+wsl2:   no
+reps:   5   seconds per run: 3
